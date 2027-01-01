@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vidioflow-core"
+version = "0.1.0"
+description = "Multilingual narration, synchronized SRT, and optional FFmpeg video"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Jasurbek Begatov"}]
+dependencies = ["edge-tts>=7.2.0,<8"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+vidioflow = "vidioflow.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vidioflow*"]
